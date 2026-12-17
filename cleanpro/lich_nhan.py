@@ -44,8 +44,12 @@ class LichNhan:
         """Huỷ lần xuất hiện đầu tiên của ma_don_giat, ghi ("huy", ma_don_giat, vi_tri), trả True.
         Không có thì trả False, không ghi gì.
         Mục 4.4: huỷ thành công thì xoá hết các thao tác đang chờ làm lại."""
-        # HOAN_THIEN
-        pass
+        for i in range(self.ds_nhan):
+            if self._lich_su[i][ma_don_giat] == ma_don_giat:
+                self.pop([i][ma_don_giat])
+                self.push("huy", ma_don_giat, i)
+                return True
+        return False
 
     def hoan_tac(self):
         """Bỏ thao tác gần nhất, đưa danh sách về trạng thái trước thao tác đó, trả về mã đơn giặt.

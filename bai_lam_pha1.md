@@ -1,33 +1,33 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 08
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
-- **Phiên bản Python (gõ `python --version`):**
+- **Họ tên:** Phạm Đình Thương
+- **Lớp:** CNTT5
+- **Link repository:** 
+- **Hệ điều hành (Windows/macOS):** Windowns
+- **Phiên bản Python (gõ `python --version`):** Python 3.14.5
 
 ## 4.1. Phân tích độ phức tạp
 
 | Hàm | Độ phức tạp thời gian (xấu nhất) | Lý do (một câu) |
-|---|---|---|
-| tim_don_giat | | |
-| loc_trung | | |
-| goi_het | | |
+|--------------|--------|-------------------------------------------------------------------------------------------------|
+| tim_don_giat | O(n)   | Vì đi qua n phần tử trong ds_don_giat tìm chính xác giá trị ma_don_giat cần tìm                 |
+| loc_trung    | O(n)   | Vì đi qua n phần tử trong ds_don_giat tìm giá trị xuất hiện đầu tiên                            |
+| goi_het      | O(n^2) | Vì có thể đơn giặt có thêm liên tục vào danh sách chờ chỉ có điều kiện dừng là khi hết đơn giặt |
 
 ## 4.2. Hàng đơn giặt chờ giặt
 
 > Chấm trực tiếp trên file cleanpro/hang_doi.py. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
-- [ ] enqueue
-- [ ] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
-- [ ] size
+- [x] enqueue
+- [x] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
+- [x] size
 
 ## 4.3. Lịch nhận đồ có nút Hoàn tác
 
 > Chấm trực tiếp trên file cleanpro/lich_nhan.py.
 
-- [ ] huy_nhan
+- [x] huy_nhan
 - [ ] hoan_tac
 
 ## 4.4. Nút Làm lại
